@@ -1,0 +1,2 @@
+chartboost.com, 6b208f2c5f2b2832f322f2b7, DIRECT
+loopme.com, 22944, DIRECT, 6c8d5f95897a5a3b
